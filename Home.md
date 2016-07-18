@@ -14,18 +14,18 @@ f)java -version      //for checking
 3)
 Download MAVEN 3.3.9 from website, unzip and paste in /usr/share
 
-Set up environment variable
-	export PATH=/usr/share/maven/bin:$PATH
+Set up environment variable    
+	export PATH=/usr/share/maven/bin:$PATH    
 
 
 ##################################################
 For permanent addition:
 
-echo "export PATH=/usr/share/apache-maven-3.3.9/bin:$PATH" >> ./bashrc
+echo "export PATH=/usr/share/apache-maven-3.3.9/bin:$PATH" >> ./bashrc    
 
-echo "export JAVA_HOME=/usr/lib/jvm/java-1.8.0-openjdk-amd64" >> ./bashrc
+echo "export JAVA_HOME=/usr/lib/jvm/java-1.8.0-openjdk-amd64" >> ./bashrc    
 
-source /home/ramkarnani/.bashrc                    //for refreshing
+source /home/ramkarnani/.bashrc                        //for refreshing
 ##################################################
 
 4)
@@ -33,7 +33,7 @@ Download and Set up intellij idea
 
 Change the home directory for Maven --> Go to File->Settings > Settings > Search for Maven and then set the directory as Home directory for Maven.
 
-Set the M2_HOME environment variable in ./bashrc
+Set the M2_HOME environment variable in ./bashrc    
 
 
 5) Extracting dbpedia
@@ -41,13 +41,13 @@ Set the M2_HOME environment variable in ./bashrc
 mvn clean install      //it would take some time, so wait and don't work in an haphazard manner
 
 
-a)If issues arisis because of openjdk-8, execute the following command:
-	update-ca-certificates -f
+a)If issues arisis because of openjdk-8, execute the following command:    
+	update-ca-certificates -f    
 
-cd dump/
-Modify the files in dump and execute following commands:
-	../run download config=download.minimal.properties
-	../run extraction config=extraction.default.properties
+cd dump/    
+Modify the files in dump and execute following commands:    
+	../run download config=download.minimal.properties    
+	../run extraction config=extraction.default.properties    
 
 b)
 Ontology
