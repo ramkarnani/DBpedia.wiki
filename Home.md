@@ -50,19 +50,19 @@ Modify the files in dump and execute following commands:
 	../run extraction config=extraction.default.properties    
 
 b)
-Ontology
+Ontology    
 	cd ../core
 	../run download-ontology
 
 c)
-Mappings
+Mappings    
 	cd ../core
 	../run download-mappings
 
-d)
-Change Settings
-	cd ../core
-	../run generate-settings
+d)    
+Change Settings    
+	cd ../core    
+	../run generate-settings    
 
 
 6) For building Apache Spark - Go to spark directory and set up all the environment variables(look at the spark guide) and execute the following command:
