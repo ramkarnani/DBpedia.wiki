@@ -3,12 +3,12 @@ Follow the instructions to set up the system, downloading wiki dump and extracti
 1) git clone git://github.com/dbpedia/extraction-framework.git
 2) INSTALL OPENJDK
 
-a)sudo add-apt-repository ppa:openjdk-r/ppa
-b)sudo apt-get update 
-c)sudo apt-get install openjdk-8-jdk
-d)sudo update-alternatives --config java
-e)sudo update-alternatives --config javac
-f)java -version      //for checking
+a)sudo add-apt-repository ppa:openjdk-r/ppa   
+b)sudo apt-get update    
+c)sudo apt-get install openjdk-8-jdk   
+d)sudo update-alternatives --config java   
+e)sudo update-alternatives --config javac       
+f)java -version      //for checking    
 
 
 3)
