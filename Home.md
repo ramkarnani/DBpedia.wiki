@@ -3,12 +3,12 @@ Follow the instructions to set up the system, downloading wiki dump and extracti
 1) git clone git://github.com/dbpedia/extraction-framework.git
 2) INSTALL OPENJDK
 
-sudo add-apt-repository ppa:openjdk-r/ppa
-sudo apt-get update 
-sudo apt-get install openjdk-8-jdk
-sudo update-alternatives --config java
-sudo update-alternatives --config javac
-java -version      //for checking
+a)sudo add-apt-repository ppa:openjdk-r/ppa
+b)sudo apt-get update 
+c)sudo apt-get install openjdk-8-jdk
+d)sudo update-alternatives --config java
+e)sudo update-alternatives --config javac
+f)java -version      //for checking
 
 
 3)
@@ -41,14 +41,10 @@ Set the M2_HOME environment variable in ./bashrc
 mvn clean install      //it would take some time, so wait and don't work in an haphazard manner
 
 
-a)
-cd dump
-
-If issues arisis because of openjdk-8, execute the following command:
+a)If issues arisis because of openjdk-8, execute the following command:
 	update-ca-certificates -f
 
 cd dump/
-
 Modify the files in dump and execute following commands:
 	../run download config=download.minimal.properties
 	../run extraction config=extraction.default.properties
