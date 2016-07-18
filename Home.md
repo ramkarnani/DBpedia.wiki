@@ -71,9 +71,11 @@ sbt/sbt	assembly/
 
 
 
-7) Install Wikipedia_Extractor(Google for it!)
+7) Install Wikipedia_Extractor(Google it!)
 
 Downloading and Extracting the dump:  
 
 wget http://download.wikimedia.org/itwiki/latest/itwiki-latest-pages-articles.xml.bz2
 python WikiExtractor.py -cb 250K -o extracted itwiki-latest-pages-articles.xml.bz2
+
+8) Install RDFLib(Google it!)
